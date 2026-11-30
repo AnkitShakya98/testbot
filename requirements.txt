@@ -1,4 +1,4 @@
-python-telegram-bot==20.7
+python-telegram-bot
 requests==2.31.0
 Flask==3.0.0
 mutagen==1.47.0
