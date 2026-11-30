@@ -1,5 +1,5 @@
 # ── Base image ────────────────────────────────────────────────────────────────
-FROM python:3.12.1-slim
+FROM --platform=linux/amd64 python:3.13-slim-bookworm
 
 # ── Environment ───────────────────────────────────────────────────────────────
 ENV PYTHONDONTWRITEBYTECODE=1 \
