@@ -1,7 +1,0 @@
-.env
-*.session
-__pycache__/
-*.pyc
-pyarmor.bug.log
-pythonscript_original.py
-pythonscript.py
